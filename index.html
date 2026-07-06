@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Water Billing Statement</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>Water Billing Statement</h1>
+        <p class="subtitle">
+            Generate customer billing statements quickly and accurately.
+        </p>
+
+        <div class="form-group">
+            <label>Customer Name</label>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Enter customer name">
+        </div>
+
+        <div class="form-group">
+            <label>Water Consumption (m³)</label>
+            <input
+                type="number"
+                id="consumption"
+                placeholder="Enter consumption">
+        </div>
+
+        <div class="form-group">
+            <label>Customer Type</label>
+
+            <select id="customerType">
+
+                <option value="">Select Type</option>
+                <option value="Regular">Regular</option>
+                <option value="Senior Citizen">Senior Citizen</option>
+                <option value="Solo Parent">Solo Parent</option>
+
+            </select>
+
+        </div>
+
+        <button id="generateBtn">
+            Generate Bill
+        </button>
+
+        <div class="counter">
+            Transactions Processed:
+            <span id="transactionCount">0</span>
+        </div>
+
+    </div>
+
+    <div class="card output">
+
+        <h2>Billing Statement</h2>
+
+        <div id="billingOutput">
+
+            <p>No billing statement generated.</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
